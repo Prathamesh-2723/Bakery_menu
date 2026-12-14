@@ -1,0 +1,17 @@
+{
+  "name": "Sweet Crumbs Bakery & Café",
+  "short_name": "Sweet Crumbs",
+  "description": "Digital QR menu, WhatsApp ordering, and 3D custom cake studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF5",
+  "theme_color": "#7C2D12",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FFFBF5"/>
+  <rect x="36" y="36" width="1128" height="558" rx="32" fill="#FFF6EB" stroke="#7C2D12" stroke-width="8"/>
+  <text x="600" y="230" text-anchor="middle" font-family="Georgia, serif" font-size="68" font-weight="bold" fill="#7C2D12">
+    Sweet Crumbs Bakery &amp; Café
+  </text>
+  <text x="600" y="310" text-anchor="middle" font-family="sans-serif" font-size="32" fill="#57534E">
+    Handcrafted pastries, sourdough &amp; specialty brews daily
+  </text>
+  <rect x="420" y="385" width="360" height="72" rx="36" fill="#7C2D12"/>
+  <text x="600" y="432" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#FFFBF5">
+    Scan QR • Order on WhatsApp
+  </text>
+</svg>
